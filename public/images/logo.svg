@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" role="img" aria-label="Construtora Horizonte">
+  <path d="M8 38a20 20 0 0 1 40 0z" fill="#f59e0b"/>
+  <rect x="2" y="40" width="52" height="4" rx="2" fill="#134e5e"/>
+  <rect x="10" y="47" width="36" height="3" rx="1.5" fill="#134e5e" opacity=".55"/>
+  <text x="64" y="30" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#134e5e">Horizonte</text>
+  <text x="65" y="46" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.2" fill="#52525b">CONSTRUTORA</text>
+</svg>

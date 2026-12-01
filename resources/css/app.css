@@ -1,0 +1,42 @@
+@import 'tailwindcss';
+
+/* Estilo base dos campos de formulário. */
+@plugin '@tailwindcss/forms';
+
+/*
+ * Onde o Tailwind procura classes. Não usamos storage/framework/views: as views
+ * compiladas no PC fariam o build local diferente do build limpo do pacote.
+ */
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../vendor/livewire/livewire/src/Features/SupportPagination/views/*.blade.php';
+@source "../**/*.blade.php";
+@source "../**/*.js";
+
+/* Alpine: esconde elementos com x-cloak até o Alpine iniciar. */
+[x-cloak] {
+    display: none !important;
+}
+
+/* Menu do celular feito com <details>: funciona sem JavaScript. */
+details > summary {
+    list-style: none;
+}
+details > summary::-webkit-details-marker {
+    display: none;
+}
+
+/*
+ * Cores da marca (fictícia): azul-petróleo da logo, cinzas,
+ * índigo no foco, verde para entradas (+) e vermelho para saídas (−).
+ * Fonte do sistema: nada de fontes externas (CSP só do próprio domínio).
+ */
+@theme {
+    --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-marca: #134e5e;
+    --color-marca-claro: #1d6b7f;
+    --color-entrada: #15803d;
+    --color-saida: #b91c1c;
+    --color-moeda: #b45309;
+}
